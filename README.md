@@ -26,34 +26,47 @@
 
 ## 替代清单
 
+> 最后更新：2026-12-29（详见文末「更新记录」）
+
 ### 即时通讯 (IM)
 
 | APP                                                         | 端对端加密 | GFWed  | 所有者、投资关系    | 隐私政策 |
 |-------------------------------------------------------------|----------|--------|------------------|--------|
-| [Telegram](https://telegram.org)                            |   支持    |   是    |                   |      |
+| [Telegram](https://telegram.org)                            |   支持    |   是    | Telegram FZ-LLC   |      |
 | [Signal](https://signal.org)                                |    是    |         | Signal Foundation |        |
-| [LINE](https://line.me)                                     |    是    |   是    | NHN               |      |
-| [iMessage](https://support.apple.com/zh-cn/HT206906)        |    是    |        | Apple             |        |
-| [FaceTime](https://support.apple.com/zh-cn/HT204380)        |    是    |        | Apple             |        |
-| [Wire](https://wire.com)                                    |    是    |   是    |               |        |
-| [Wickr Me](https://wickr.com)                               |    是    |        | Wickr Inc     |        |
-| [Element](https://element.io) (Riot)                        |    是    |   是    |               |        |
-| [qTox](https://qtox.github.io)                              |    是    |        |               |        |
+| [SimpleX Chat](https://simplex.chat)                        |    是    |         | SimpleX Chat Ltd  |        |
+| [LINE](https://line.me)                                     |    是    |   是    | LY Corporation    |      |
+| [iMessage](https://support.apple.com/zh-cn/HT206906)        |    是    |         | Apple             |        |
+| [FaceTime](https://support.apple.com/zh-cn/HT204380)        |    是    |         | Apple             |        |
+| [Wire](https://wire.com)                                    |    是    |   是    | Wire Swiss GmbH   |        |
+| [Element](https://element.io) (Riot)                        |    是    |   是    | Element / Matrix  |        |
+| [qTox](https://qtox.github.io)                              |    是    |        | qTox 社区         |        |
 | [Potato](https://potato.im)                                 |   未知   |        |                |        |
 | [钉钉](https://www.dingtalk.com)                             |    否    |        | 阿里巴巴         |        |
 | [飞书](https://www.feishu.cn)                                |    否    |        | 字节跳动       |        |
 | QQ                                                          |    否    |        | 腾讯              |        |
-| [Zoom](https://zoom.us)                                     |   支持    |        |                   |        |
-| [KakaoTalk](https://www.kakaocorp.com/service/KakaoTak)     |   支持   |   是   |                   |       |
-| [Viber](https://www.viber.com)                              |    是    |    是   |                   |        |
-| [Facebook Messenger](https://www.messenger.com)             |   支持    |   是   | Facebook          |       |
-| [WhatsApp](https://www.whatsapp.com)                        |    是    |   是   | Facebook          |       |
+| [Zoom](https://zoom.us)                                     |   支持    |        | Zoom              |        |
+| [KakaoTalk](https://www.kakaocorp.com/service/KakaoTak)     |   支持   |   是   | Kakao            |       |
+| [Viber](https://www.viber.com)                              |    是    |    是   | Rakuten          |        |
+| [Facebook Messenger](https://www.messenger.com)             |   支持    |   是   | Meta              |       |
+| [WhatsApp](https://www.whatsapp.com)                        |    是    |   是   | Meta              |       |
 | [Google Messages](https://messages.google.com)              |   支持    |   是   | Google            |       |
-| [Google Duo](https://duo.google.com)                        |    是    |   是   | Google            |       |
-| [Skype](https://www.skype.com)                              |    否    |        | 微软               |        |
-| [Slack](https://slack.com)                                  |    否    |   是   | 微软               |        |
+| [Google Meet](https://meet.google.com)                      |    是    |   是   | Google            |       |
+| [Slack](https://slack.com)                                  |    否    |   是   | Salesforce        |       |
 | [Microsoft Teams](https://www.microsoft.com/microsoft-teams)|    否    |        | 微软  |        |
 | [Discord](https://discord.com)                              |    否    |  时常   | 腾讯参与投资        |       |
-| [Snapchat](https://www.snapchat.com)                        |    否    |  是    |         |       |
+| [Snapchat](https://www.snapchat.com)                        |    否    |  是    | Snap Inc.        |       |
+
+#### 已停运 / 已并入
+
+| APP                                                         | 变动说明 |
+|-------------------------------------------------------------|----------|
+| Wickr Me                                                    | 2023-12-31 停运（原属 AWS） |
+| Google Duo                                                  | 2022 年并入 Google Meet，原 App 已下线 |
+| Skype                                                       | 2025-05-05 停止运营，微软主推 Microsoft Teams |
 
 (WIP)
+
+## 更新记录
+
+- 2026-12-29：核对并更新 IM 替代清单（停运/并购变动、所有权变更，新增 SimpleX Chat、Google Meet）。
